@@ -6,8 +6,8 @@
 <img src="https://img.shields.io/badge/Price-Free-brightgreen?style=for-the-badge" alt="Free">
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-<a href="https://github.com/netrair/NetraVPN/stargazers"><img src="https://img.shields.io/github/stars/netrair/NetraVPN?style=for-the-badge&color=yellow" alt="Stars"></a>
-<a href="https://github.com/netrair/NetraVPN/commits/main"><img src="https://img.shields.io/github/last-commit/netrair/NetraVPN?style=for-the-badge&color=blue" alt="Last commit"></a>
+<a href="https://github.com/netrair/NetraVPN/stargazers"><img src="https://img.shields.io/github/stars/netrair/NetraVPN?style=for-the-badge&color=yellow&cacheSeconds=300" alt="Stars"></a>
+<a href="https://github.com/netrair/NetraVPN/commits/main"><img src="https://img.shields.io/github/last-commit/netrair/NetraVPN?style=for-the-badge&color=blue&cacheSeconds=300" alt="Last commit"></a>
 
 </div>
 
@@ -38,3 +38,11 @@
 📥 **[Download the latest release](https://github.com/netrair/NetraVPN/releases/latest)**
 
 > ⚠️ This project is not open-source. Only application binaries are provided.
+
+---
+
+<div align="center">
+
+⭐ اگه برنامه به کارتون اومد، یه ستاره بدید | If you like it, give it a star ⭐
+
+</div>
